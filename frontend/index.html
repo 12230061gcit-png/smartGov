@@ -1,0 +1,54 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bhutan SmartGov AI Assistant</title>
+<link rel="icon" href="assets/emblem.svg">
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/app.js"></script>
+</head>
+<body>
+<aside id="sidebar" aria-label="SmartGov">
+  <div class="brand"><img src="assets/emblem.svg" alt=""><div>Bhutan<br><strong>SmartGov</strong><small>AI Assistant</small></div></div>
+  <section class="intro">
+    <h2><i data-icon="info"></i> About SmartGov</h2>
+    <p>An AI-powered assistant designed to help citizens access government services and information in Bhutan.</p>
+    <div class="badge"><span>✦</span><div>Development Prototype<small>Powered by AI ✨</small></div></div>
+  </section>
+  <nav aria-label="Main">
+    <button data-page="Chat" aria-current="page"><i data-icon="chat"></i>Chat</button>
+    <button data-page="Document Assistant"><i data-icon="file"></i>Document Assistant</button>
+    <button data-page="Service Finder"><i data-icon="search"></i>Service Finder</button>
+    <button data-page="About"><i data-icon="info"></i>About</button>
+  </nav>
+</aside>
+<button id="shade" aria-label="Close menu" tabindex="-1"></button>
+<main>
+  <header>
+    <button id="menu" aria-controls="sidebar" aria-expanded="false" aria-label="Open menu"><i data-icon="menu"></i></button>
+    <button id="theme" aria-label="Dark mode" aria-pressed="false"><i data-icon="sun"></i></button>
+  </header>
+  <div class="scroll">
+    <section class="hero">
+      <h1>Bhutan <strong>SmartGov</strong><br>AI Assistant</h1>
+      <p>Ask questions. <span>Find information.</span> Access government services — easily.</p>
+    </section>
+    <section id="panel" hidden><h2 id="heading"></h2><p id="description"></p>
+      <input type="search" id="search" aria-label="Search services" placeholder="Search services" hidden>
+    </section>
+    <div id="messages" role="log" aria-label="Conversation"></div>
+    <div id="questions"></div>
+  </div>
+  <footer>
+    <div id="attachment" hidden><span></span><button aria-label="Remove attachment">×</button></div>
+    <form>
+      <input type="file" id="file" hidden>
+      <button type="button" id="attach" aria-label="Attach a sample file" title="Attach a sample file"><i data-icon="clip"></i></button>
+      <textarea rows="1" aria-label="Ask about government services" placeholder="Ask about government services..."></textarea>
+      <button id="send" aria-label="Send message"><i data-icon="send"></i></button>
+    </form>
+  </footer>
+</main>
+</body>
+</html>
